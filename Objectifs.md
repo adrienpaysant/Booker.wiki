@@ -6,7 +6,6 @@ Objectifs principaux :
 - Login/Register
 - 2 Niveaux de login : lecteur/auteur
 - Page de sélection des livres (Titre/image)
-- Pagination
 - Page d’ajout de livres
 - Recherche simple de livre
 - Recherche avancée de livre
