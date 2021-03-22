@@ -4,7 +4,7 @@ Le but de notre projet est de réaliser un site internet permettant de répertor
 Objectifs principaux : 
 
 - Login/Register
-- 3 Niveaux de login : lecteur/auteur/administrateur
+- 2 Niveaux de login : lecteur/auteur
 - Page de sélection des livres (Titre/image)
 - Pagination
 - Page d’ajout de livres
@@ -16,7 +16,7 @@ Objectifs principaux :
 Objectifs secondaires
 
 - Page livres(description/image/titre/date/auteur/édition)
-- Page modification de livre pour auteurs/administrateur
+- Page modification de livre pour auteurs
 - Commentaires sur le livre
 - Notes sur le livre(étoiles)
 
