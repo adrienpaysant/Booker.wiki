@@ -15,7 +15,7 @@ Objectifs principaux :
 
 Objectifs secondaires
 
-- Page livres(description/image/titre/date/auteur/édition)
+- Page livres(description/image/titre/date/auteur/édition/lien achat/catégories)
 - Page modification de livre pour auteurs
 - Commentaires sur le livre
 - Notes sur le livre(étoiles)
