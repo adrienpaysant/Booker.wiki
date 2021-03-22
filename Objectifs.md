@@ -22,4 +22,4 @@ Objectifs secondaires
 
 Objectifs facultatifs
 
-- Login avec OAuth -> Google+/Facebook
+- Login avec OAuth -> Google/Facebook
