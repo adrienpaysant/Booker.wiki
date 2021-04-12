@@ -1,3 +1,3 @@
 Here is our Database specification  : 
 
-![](/images/db_png.png)
+![](images/db_png.png)
